@@ -1,0 +1,24 @@
+﻿<Window x:Class="WarehouseApp.Views.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WarehouseApp.Views"
+        mc:Ignorable="d"
+        Title="Вход в систему" Height="260" Width="380"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="30">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <TextBlock Grid.Row="0" Text="Логин" Margin="0,0,0,5"/>
+        <TextBox Grid.Row="1" x:Name="TxtLogin" Height="28" Margin="0,0,0,10"/>
+        <TextBlock Grid.Row="2" Text="Пароль" Margin="0,0,0,5"/>
+        <PasswordBox Grid.Row="3" x:Name="TxtPassword" Height="28" Margin="0,0,0,15"/>
+        <Button Grid.Row="4" Content="Войти" Height="32" Click="BtnLogin_Click"/>
+    </Grid>
+</Window>

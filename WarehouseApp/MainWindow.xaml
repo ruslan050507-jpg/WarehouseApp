@@ -1,0 +1,24 @@
+﻿<Window x:Class="WarehouseApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WarehouseApp"
+        mc:Ignorable="d"
+       Title="Складской учёт" Height="600" Width="900" WindowStartupLocation="CenterScreen">
+    <DockPanel>
+        <Border DockPanel.Dock="Top" Background="#EEE" Padding="10">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock x:Name="TxtUserInfo" FontWeight="Bold" VerticalAlignment="Center"/>
+                <Button Content="Главная" Margin="20,0,0,0" Padding="10,4" Click="BtnDashboard_Click"/>
+                <Button Content="Остатки" Margin="5,0,0,0" Padding="10,4" Click="BtnStock_Click"/>
+                <Button Content="История" Margin="5,0,0,0" Padding="10,4" Click="BtnMovement_Click"/>
+                <Button Content="Аналитика" Margin="5,0,0,0" Padding="10,4" Click="BtnAnalytics_Click"/>
+                <Button x:Name="BtnShipment" Content="Отгрузка" Margin="5,0,0,0" Padding="10,4" Click="BtnShipment_Click"/>
+                <Button x:Name="BtnProducts" Content="Товары" Margin="5,0,0,0" Padding="10,4" Click="BtnProducts_Click"/>
+            </StackPanel>
+        </Border>
+        <ContentControl x:Name="ContentArea"/>
+    </DockPanel>
+</Window>
+
